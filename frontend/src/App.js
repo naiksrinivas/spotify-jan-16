@@ -4,7 +4,7 @@ import Login from './components/Login';
 import PlaylistList from './components/PlaylistList';
 import { SpotifyContext } from './context/SpotifyContext';
 import './styles/shared.css';
-import { API_URL, BASE_URL } from './config';
+import { API_URL } from './config';
 
 function App() {
     const [accessToken, setAccessToken] = useState(null);

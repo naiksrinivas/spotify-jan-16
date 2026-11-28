@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import axios from 'axios';
 import './PlaylistGrid.css';
 import '../styles/loading.css';
 
