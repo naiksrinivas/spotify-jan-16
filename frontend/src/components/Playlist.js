@@ -30,7 +30,7 @@ function Playlist({ selectedPlaylist, onBackClick }) {
                 // Extract unique album art URLs using Set
                 const uniqueImages = new Set(
                     tracks
-                        .map(item => item.track?.album?.images[0]?.url)
+                        .map(item => item.track?.album?.images?.[0]?.url)
                         .filter(url => url != null)
                 );
 

@@ -54,14 +54,14 @@ function PlaylistList() {
                     <h1>Your Playlists</h1>
                     <h2>Select a playlist to generate playlist image grid</h2>
                     <div className="playlist-grid">
-                        {playlists.map(playlist => (
+                        {playlists?.map(playlist => (
                             <div 
                                 key={playlist.id}
                                 onClick={() => handlePlaylistClick(playlist)}
                                 className="playlist-item"
                             >
                                 <img 
-                                    src={playlist.images[0]?.url}
+                                    src={playlist.images?.[0]?.url || '/logo512.png'}
                                     alt={playlist.name}
                                 />
                                 <p>{playlist.name}</p>
